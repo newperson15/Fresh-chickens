@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fresh chickens</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <img src="images/logo1.jpg" alt="Biznes logotipi" class="logo">
+      <h1>Fresh chicken — Hamyonbob va Halol</h1>
+      <p class="slogan">Yangi, sifatli tovuq mahsulotlari — yetkazib berish mavjud</p>
+      <a href="#products" class="btn">Mahsulotlarga qarang</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>Biz haqimizda</h2>
+      <p>
+        Biz — oilaviy tovuq biznesi bilan 1990 yildan beri shugullanamiz.
+        Bizning mahsulotlarimiz halolligiga kafolat beramiz.
+        Biz turli hil viloyatlardan katta miqdorda import qilamiz.
+      </p>
+    </section>
+
+    <section id="products" class="card">
+      <h2>Mahsulotlar</h2>
+      <div class="products-grid">
+        <div class="product">
+          <img src="images/file.jpg" alt="Tovuq go'shti">
+          <h3>Tovuq filesi</h3>
+          <p>Yumshoq va suyaksiz joyi</p>
+          <p class="price">Narx: 48 ming sum</p>
+        </div>
+        <div class="product">
+          <img src="images/qanot.jpg" alt="Tuxum">
+          <h3>Tovuq qanotchasi</h3>
+          <p>Kabob uchun ideal tanlov</p>
+          <p class="price">Narx: 40 ming sum</p>
+        </div>
+        <div class="product">
+          <img src="images/son.jpg" alt="Tirik tovuq">
+          <h3>Tovuq soni</h3>
+          <p>Ovqat tanlamas shirin joyi</p>
+          <p class="price">Narx: 30 ming sum</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="card">
+      <h2>Xizmatlar</h2>
+      <ul>
+        <li>Viloyat ichiga dastavka</li>
+        <li>Turli hil shashliklar tayyorlash </li>
+        <li>Buyurtma uchun marinovka xizmati</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Aloqa</h2>
+      <p>Telefon: <a href="tel:+998932593144">+998932593144</a></p>
+      <p>Manzil: Shahrixon t, Faxriddinov n 4</p>
+      <p>Instagram: <a href="https://instagram.com/shukurxonmukhiddinov" target="_blank">@shukur862</a></p>
+
+      <form id="contactForm" class="contact-form">
+        <label>
+          Ism:
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Telefon:
+          <input type="tel" name="phone" required>
+        </label>
+        <label>
+          Xabar:
+          <textarea name="message" rows="3" required></textarea>
+        </label>
+        <button type="submit" class="btn">Yuborish</button>
+        <p id="formMsg" class="form-msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Fresh chicken — Hardoim yetakchi</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
